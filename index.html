@@ -8,8 +8,14 @@
         <h2>Insurance Premium Predictor</h2>
         <form action="/predict" method="post">
             <label>Age:</label>
-            <input type="number" name="age" required>
-
+            
+            <select name="age" required>
+                <option value="Normal">Select Age</option>
+                {%for i in range(1, 51)%}
+                    <option value={{i}}>{{i}}</option>
+                {%endfor%}
+            </select>
+           
             <label>BMI Category:</label>
             <select name="BMI_Category" required>
                 <option value="Normal">Normal</option>
